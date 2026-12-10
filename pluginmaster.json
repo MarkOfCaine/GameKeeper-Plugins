@@ -3,30 +3,32 @@
     "Author": "MarkOfCaine",
     "Name": "The Game Keeper",
     "InternalName": "GameKeeper",
-    "AssemblyVersion": "0.1.3.0",
+    "AssemblyVersion": "0.1.4.0",
     "Description": "Host private party games starting with King of Diamonds.",
     "Punchline": "A game master for private FFXIV events.",
     "ApplicableVersion": "any",
     "DalamudApiLevel": 15,
     "AcceptsFeedback": false,
     "RepoUrl": "https://github.com/MarkOfCaine/GameKeeper-Plugins",
-    "DownloadLinkInstall": "https://raw.githubusercontent.com/MarkOfCaine/GameKeeper-Plugins/1ff5bcdb2204812aaa8ede4fadb4e6104adf2e0e/GameKeeper.zip",
-    "DownloadLinkUpdate": "https://raw.githubusercontent.com/MarkOfCaine/GameKeeper-Plugins/1ff5bcdb2204812aaa8ede4fadb4e6104adf2e0e/GameKeeper.zip",
-    "DownloadLinkTesting": "https://raw.githubusercontent.com/MarkOfCaine/GameKeeper-Plugins/1ff5bcdb2204812aaa8ede4fadb4e6104adf2e0e/GameKeeper.zip"
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/MarkOfCaine/GameKeeper-Plugins/c61e60e0a47221bbcc37565ebef9d70ccb0a67bf/GameKeeper.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/MarkOfCaine/GameKeeper-Plugins/c61e60e0a47221bbcc37565ebef9d70ccb0a67bf/GameKeeper.zip",
+    "DownloadLinkTesting": "https://raw.githubusercontent.com/MarkOfCaine/GameKeeper-Plugins/c61e60e0a47221bbcc37565ebef9d70ccb0a67bf/GameKeeper.zip",
+    "Changelog": "Host approval and revocation for local Black Signal device pairing with the matching 0.1.4.0 launcher."
   },
   {
     "Author": "MarkOfCaine",
     "Name": "Black Signal",
     "InternalName": "BlackSignal",
-    "AssemblyVersion": "0.1.3.0",
+    "AssemblyVersion": "0.1.4.0",
     "Description": "An opt-in participant terminal for private Game Keeper invitations.",
     "Punchline": "You have been selected.",
     "ApplicableVersion": "any",
     "DalamudApiLevel": 15,
     "AcceptsFeedback": false,
     "RepoUrl": "https://github.com/MarkOfCaine/GameKeeper-Plugins",
-    "DownloadLinkInstall": "https://raw.githubusercontent.com/MarkOfCaine/GameKeeper-Plugins/1ff5bcdb2204812aaa8ede4fadb4e6104adf2e0e/BlackSignal.zip",
-    "DownloadLinkUpdate": "https://raw.githubusercontent.com/MarkOfCaine/GameKeeper-Plugins/1ff5bcdb2204812aaa8ede4fadb4e6104adf2e0e/BlackSignal.zip",
-    "DownloadLinkTesting": "https://raw.githubusercontent.com/MarkOfCaine/GameKeeper-Plugins/1ff5bcdb2204812aaa8ede4fadb4e6104adf2e0e/BlackSignal.zip"
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/MarkOfCaine/GameKeeper-Plugins/c61e60e0a47221bbcc37565ebef9d70ccb0a67bf/BlackSignal.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/MarkOfCaine/GameKeeper-Plugins/c61e60e0a47221bbcc37565ebef9d70ccb0a67bf/BlackSignal.zip",
+    "DownloadLinkTesting": "https://raw.githubusercontent.com/MarkOfCaine/GameKeeper-Plugins/c61e60e0a47221bbcc37565ebef9d70ccb0a67bf/BlackSignal.zip",
+    "Changelog": "Simpler player screen and one-time device pairing with the matching same-PC 0.1.4.0 launcher. Manual connection is under Advanced."
   }
 ]
