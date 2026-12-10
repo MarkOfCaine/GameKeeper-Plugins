@@ -3,32 +3,32 @@
     "Author": "MarkOfCaine",
     "Name": "The Game Keeper",
     "InternalName": "GameKeeper",
-    "AssemblyVersion": "0.1.5.0",
+    "AssemblyVersion": "0.1.6.0",
     "Description": "Host private party games starting with King of Diamonds.",
     "Punchline": "A game master for private FFXIV events.",
     "ApplicableVersion": "any",
     "DalamudApiLevel": 15,
     "AcceptsFeedback": false,
     "RepoUrl": "https://github.com/MarkOfCaine/GameKeeper-Plugins",
-    "DownloadLinkInstall": "https://raw.githubusercontent.com/MarkOfCaine/GameKeeper-Plugins/f82cb01846dc5b2e905114ab132f601b6b5e4c18/GameKeeper.zip",
-    "DownloadLinkUpdate": "https://raw.githubusercontent.com/MarkOfCaine/GameKeeper-Plugins/f82cb01846dc5b2e905114ab132f601b6b5e4c18/GameKeeper.zip",
-    "DownloadLinkTesting": "https://raw.githubusercontent.com/MarkOfCaine/GameKeeper-Plugins/f82cb01846dc5b2e905114ab132f601b6b5e4c18/GameKeeper.zip",
-    "Changelog": "Connect to the local Black Signal relay with one click. Works with the current 0.1.4.0 launcher and Black Signal plugin."
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/MarkOfCaine/GameKeeper-Plugins/088c415a82c2e2fd9eaaea50f843b940b95bbf23/GameKeeper-private-test-0.1.6.0.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/MarkOfCaine/GameKeeper-Plugins/088c415a82c2e2fd9eaaea50f843b940b95bbf23/GameKeeper-private-test-0.1.6.0.zip",
+    "DownloadLinkTesting": "https://raw.githubusercontent.com/MarkOfCaine/GameKeeper-Plugins/088c415a82c2e2fd9eaaea50f843b940b95bbf23/GameKeeper-private-test-0.1.6.0.zip",
+    "Changelog": "Remote invite preview: keeps one-click local connection and supports approval of remote players. Requires matching 0.1.6 relay for Funnel play; live two-PC verification pending."
   },
   {
     "Author": "MarkOfCaine",
     "Name": "Black Signal",
     "InternalName": "BlackSignal",
-    "AssemblyVersion": "0.1.4.0",
-    "Description": "An opt-in participant terminal for private Game Keeper invitations.",
+    "AssemblyVersion": "0.1.6.0",
+    "Description": "An opt-in participant terminal for Game Keeper invitations. When enabled, this build checks the organizer's invite channel automatically. You can pause remote invites in Settings.",
     "Punchline": "You have been selected.",
     "ApplicableVersion": "any",
     "DalamudApiLevel": 15,
     "AcceptsFeedback": false,
     "RepoUrl": "https://github.com/MarkOfCaine/GameKeeper-Plugins",
-    "DownloadLinkInstall": "https://raw.githubusercontent.com/MarkOfCaine/GameKeeper-Plugins/c61e60e0a47221bbcc37565ebef9d70ccb0a67bf/BlackSignal.zip",
-    "DownloadLinkUpdate": "https://raw.githubusercontent.com/MarkOfCaine/GameKeeper-Plugins/c61e60e0a47221bbcc37565ebef9d70ccb0a67bf/BlackSignal.zip",
-    "DownloadLinkTesting": "https://raw.githubusercontent.com/MarkOfCaine/GameKeeper-Plugins/c61e60e0a47221bbcc37565ebef9d70ccb0a67bf/BlackSignal.zip",
-    "Changelog": "Simpler player screen and one-time device pairing with the matching same-PC 0.1.4.0 launcher. Manual connection is under Advanced."
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/MarkOfCaine/GameKeeper-Plugins/088c415a82c2e2fd9eaaea50f843b940b95bbf23/BlackSignal-private-test-0.1.6.0.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/MarkOfCaine/GameKeeper-Plugins/088c415a82c2e2fd9eaaea50f843b940b95bbf23/BlackSignal-private-test-0.1.6.0.zip",
+    "DownloadLinkTesting": "https://raw.githubusercontent.com/MarkOfCaine/GameKeeper-Plugins/088c415a82c2e2fd9eaaea50f843b940b95bbf23/BlackSignal-private-test-0.1.6.0.zip",
+    "Changelog": "Remote invite preview: automatically listens for this organizer's invites while enabled. Pause invites in Settings. No pairing code or token on the player side. Requires the host's matching 0.1.6 relay and configured Funnel; live two-PC verification pending."
   }
 ]
