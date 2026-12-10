@@ -3,17 +3,17 @@
     "Author": "MarkOfCaine",
     "Name": "The Game Keeper",
     "InternalName": "GameKeeper",
-    "AssemblyVersion": "0.1.4.0",
+    "AssemblyVersion": "0.1.5.0",
     "Description": "Host private party games starting with King of Diamonds.",
     "Punchline": "A game master for private FFXIV events.",
     "ApplicableVersion": "any",
     "DalamudApiLevel": 15,
     "AcceptsFeedback": false,
     "RepoUrl": "https://github.com/MarkOfCaine/GameKeeper-Plugins",
-    "DownloadLinkInstall": "https://raw.githubusercontent.com/MarkOfCaine/GameKeeper-Plugins/c61e60e0a47221bbcc37565ebef9d70ccb0a67bf/GameKeeper.zip",
-    "DownloadLinkUpdate": "https://raw.githubusercontent.com/MarkOfCaine/GameKeeper-Plugins/c61e60e0a47221bbcc37565ebef9d70ccb0a67bf/GameKeeper.zip",
-    "DownloadLinkTesting": "https://raw.githubusercontent.com/MarkOfCaine/GameKeeper-Plugins/c61e60e0a47221bbcc37565ebef9d70ccb0a67bf/GameKeeper.zip",
-    "Changelog": "Host approval and revocation for local Black Signal device pairing with the matching 0.1.4.0 launcher."
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/MarkOfCaine/GameKeeper-Plugins/f82cb01846dc5b2e905114ab132f601b6b5e4c18/GameKeeper.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/MarkOfCaine/GameKeeper-Plugins/f82cb01846dc5b2e905114ab132f601b6b5e4c18/GameKeeper.zip",
+    "DownloadLinkTesting": "https://raw.githubusercontent.com/MarkOfCaine/GameKeeper-Plugins/f82cb01846dc5b2e905114ab132f601b6b5e4c18/GameKeeper.zip",
+    "Changelog": "Connect to the local Black Signal relay with one click. Works with the current 0.1.4.0 launcher and Black Signal plugin."
   },
   {
     "Author": "MarkOfCaine",
