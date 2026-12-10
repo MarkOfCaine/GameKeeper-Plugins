@@ -3,30 +3,30 @@
     "Author": "MarkOfCaine",
     "Name": "The Game Keeper",
     "InternalName": "GameKeeper",
-    "AssemblyVersion": "0.1.0.0",
+    "AssemblyVersion": "0.1.1.0",
     "Description": "Host private party games starting with King of Diamonds.",
     "Punchline": "A game master for private FFXIV events.",
     "ApplicableVersion": "any",
     "DalamudApiLevel": 15,
     "AcceptsFeedback": false,
     "RepoUrl": "https://github.com/MarkOfCaine/GameKeeper-Plugins",
-    "DownloadLinkInstall": "https://github.com/MarkOfCaine/GameKeeper-Plugins/releases/download/v0.1.0-preview.1/GameKeeper.zip",
-    "DownloadLinkUpdate": "https://github.com/MarkOfCaine/GameKeeper-Plugins/releases/download/v0.1.0-preview.1/GameKeeper.zip",
-    "DownloadLinkTesting": "https://github.com/MarkOfCaine/GameKeeper-Plugins/releases/download/v0.1.0-preview.1/GameKeeper.zip"
+    "DownloadLinkInstall": "https://github.com/MarkOfCaine/GameKeeper-Plugins/releases/download/v0.1.1-preview.1/GameKeeper.zip",
+    "DownloadLinkUpdate": "https://github.com/MarkOfCaine/GameKeeper-Plugins/releases/download/v0.1.1-preview.1/GameKeeper.zip",
+    "DownloadLinkTesting": "https://github.com/MarkOfCaine/GameKeeper-Plugins/releases/download/v0.1.1-preview.1/GameKeeper.zip"
   },
   {
     "Author": "MarkOfCaine",
     "Name": "Black Signal",
     "InternalName": "BlackSignal",
-    "AssemblyVersion": "0.1.0.0",
+    "AssemblyVersion": "0.1.1.0",
     "Description": "An opt-in participant terminal for private Game Keeper invitations.",
     "Punchline": "You have been selected.",
     "ApplicableVersion": "any",
     "DalamudApiLevel": 15,
     "AcceptsFeedback": false,
     "RepoUrl": "https://github.com/MarkOfCaine/GameKeeper-Plugins",
-    "DownloadLinkInstall": "https://github.com/MarkOfCaine/GameKeeper-Plugins/releases/download/v0.1.0-preview.1/BlackSignal.zip",
-    "DownloadLinkUpdate": "https://github.com/MarkOfCaine/GameKeeper-Plugins/releases/download/v0.1.0-preview.1/BlackSignal.zip",
-    "DownloadLinkTesting": "https://github.com/MarkOfCaine/GameKeeper-Plugins/releases/download/v0.1.0-preview.1/BlackSignal.zip"
+    "DownloadLinkInstall": "https://github.com/MarkOfCaine/GameKeeper-Plugins/releases/download/v0.1.1-preview.1/BlackSignal.zip",
+    "DownloadLinkUpdate": "https://github.com/MarkOfCaine/GameKeeper-Plugins/releases/download/v0.1.1-preview.1/BlackSignal.zip",
+    "DownloadLinkTesting": "https://github.com/MarkOfCaine/GameKeeper-Plugins/releases/download/v0.1.1-preview.1/BlackSignal.zip"
   }
 ]
